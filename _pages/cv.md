@@ -43,25 +43,25 @@ Work experience
 ======
 ### Academic Appointments
 
-**<span style="color:#7EA6E0;">[A1]</span> Lecturer (Full-time)**  
+**<span style="color:#7EA6E0;">[A2]</span> Lecturer (Full-time)**  
 *Victoria University, Australia*  
-**December 2025 – Present**  
+**December 2025 – July 2026**  
 - Research Directions: Cybersecurity, Split Learning  
 - Project: *Secure and Robust Watermarking in Split Learning*
 
-**<span style="color:#7EA6E0;">[A2]</span> Senior Research Fellow (Full-time, Level B)**  
+**<span style="color:#7EA6E0;">[A3]</span> Senior Research Fellow (Full-time, Level B)**  
 *RMIT University, Australia*  
 **November 2024 – November 2025**  
 - Research Directions: Cybersecurity, Split Learning  
 - Project: *Preventing Exfiltration of Sensitive Data by Malicious Insiders or Malwares*
 
-**<span style="color:#7EA6E0;">[A3]</span> Research Assistant (Part-time)**  
+**<span style="color:#7EA6E0;">[A4]</span> Research Assistant (Part-time)**  
 *RWTH Aachen University, Aachen, Germany*  
 **February 2024 – August 2024**  
 - Research Directions: Joint Beamforming and Scheduling  
 - Project: *Optimized Beamforming and Scheduling for OFDMA Systems*
 
-**<span style="color:#7EA6E0;">[A4]</span> Research Assistant (Part-time)**  
+**<span style="color:#7EA6E0;">[A5]</span> Research Assistant (Part-time)**  
 *Deakin University, Australia*  
 **July 2023 – December 2023**  
 - Research Directions: Edge Data Integrity Verification Pre-selection, Federated Learning, Consensus Algorithms  
