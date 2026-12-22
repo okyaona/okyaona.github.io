@@ -37,7 +37,6 @@ Education
   Database Systems, Probability and Mathematical Statistics, Advanced Mathematics, Linear Algebra  
 - Thesis: *Research on Offensive and Defensive Technology of Network Firewall*
 
----
 
 Work experience
 ======
@@ -67,7 +66,6 @@ Work experience
 - Research Directions: Edge Data Integrity Verification Pre-selection, Federated Learning, Consensus Algorithms  
 - Project: *Secure and Efficient Edge Data Integrity Verification Supported by Pre-selection*
 
----
 
 ### Industry Experience
 
