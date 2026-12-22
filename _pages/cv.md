@@ -13,7 +13,7 @@ Education
 ======
 **<span style="color:#7EA6E0;">[E1]</span> Ph.D. in Information Technology**  
 *Deakin University, Victoria, Australia*  
-**July 2021 – February 2025**  
+**July 2021 – June 2025**<br>
 - Research Directions: Blockchain Consensus Algorithms, Edge Data Integrity, Federated Learning, Edge Computing  
 - Thesis: *Secure and Efficient Edge Data Integrity Verification using Blockchain and Federated Learning*
 

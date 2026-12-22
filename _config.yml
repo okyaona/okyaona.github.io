@@ -26,11 +26,11 @@ author:
   avatar           : "personal.jpg"
   name             : "Yao Zhao"
   pronouns         : "she/her"  
-  bio              : "Researcher in distributed systems, Edge AI, and cybersecurity."
-  location         : "Melbourne, Australia"
-  employer         : "Victoria University"
+  bio              : "Researcher in multi-agent systems, large language models, and edge computing."
+  location         : ""
+  employer         : "Nanjing University of Posts and Telecommunications"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "yao.zhao@njupt.edu.cn"
 
   # Academic websites
   academia         : # URL
