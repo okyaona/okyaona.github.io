@@ -27,6 +27,22 @@
   }
 }
 
+.cv-section-heading,
+.cv-subsection-heading {
+  border: 0;
+
+  &::after {
+    content: "";
+    display: block;
+    margin-top: 0.4em;
+    border-bottom: 1px solid var(--global-border-color);
+  }
+}
+
+.cv-subsection-heading::after {
+  width: 50%;
+}
+
 .archive__subtitle {
   margin: 1.414em 0 0;
   padding-bottom: 0.5em;

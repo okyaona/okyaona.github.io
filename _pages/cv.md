@@ -9,8 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
+<h1 class="cv-section-heading">Education</h1>
+
 **<span style="color:#7EA6E0;">[E1]</span> Ph.D. in Information Technology**  
 *Deakin University, Victoria, Australia*  
 **July 2021 – June 2025**<br>
@@ -38,9 +38,9 @@ Education
 - Thesis: *Research on Offensive and Defensive Technology of Network Firewall*
 
 
-Work experience
-======
-### Academic Appointments
+<h1 class="cv-section-heading">Work experience</h1>
+
+<h3 class="cv-subsection-heading">Academic Appointments</h3>
 
 **<span style="color:#7EA6E0;">[A1]</span> Lecturer (Full-time)**  
 *Victoria University, Australia*  
@@ -67,7 +67,7 @@ Work experience
 - Project: *Secure and Efficient Edge Data Integrity Verification Supported by Pre-selection*
 
 
-### Industry Experience
+<h3 class="cv-subsection-heading">Industry Experience</h3>
 
 **<span style="color:#7EA6E0;">[I1]</span> Product Manager (Full-time)**  
 *Suning.com Co., Ltd., Nanjing, China*  
